@@ -1,0 +1,174 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --coffee-700: #68452f;
+  --espresso: #30231c;
+  --ivory: #f7f3ec;
+  --gold: #c49a55;
+  --amber: #e8b96b;
+  --surface: #30231c;
+  --surface-2: #3b291f;
+  --surface-3: #4a3124;
+  --text: #f7f3ec;
+  --muted: #d8c9b8;
+  --border: rgba(247, 243, 236, 0.12);
+}
+
+.theme-light {
+  --surface: #f7f3ec;
+  --surface-2: #fdfbf7;
+  --surface-3: #f3eadd;
+  --text: #30231c;
+  --muted: #5a4638;
+  --border: rgba(48, 35, 28, 0.12);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--surface);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.theme-light body {
+  background: var(--surface);
+  color: var(--text);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Fraunces", Georgia, Cambria, serif;
+}
+
+::selection {
+  background: rgba(196, 154, 85, 0.35);
+  color: #30231c;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #b98e68 transparent;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(185, 142, 104, 0.55);
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background-clip: content-box;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #c49a55;
+  outline-offset: 2px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.ivory-bg {
+  background: #f7f3ec;
+}
+
+.espresso-text {
+  color: #30231c;
+}
+
+.gold-text {
+  color: #c49a55;
+}
+
+.card-ivory {
+  background: #fffdf9;
+  border: 1px solid rgba(104, 69, 47, 0.12);
+  box-shadow: 0 18px 50px rgba(48, 35, 28, 0.1);
+}
+
+.input-soft {
+  background: #fffdf9;
+  border: 1px solid rgba(104, 69, 47, 0.16);
+  color: #30231c;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.input-soft:focus {
+  border-color: #68452f;
+  box-shadow: 0 0 0 3px rgba(196, 154, 85, 0.22);
+  outline: none;
+}
+
+.input-soft::placeholder {
+  color: #8a7564;
+}
+
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(196, 154, 85, 0.7), transparent);
+}
+
+.leaflet-container {
+  background: #2b1d16;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #fffdf9;
+  color: #30231c;
+  box-shadow: 0 18px 50px rgba(48, 35, 28, 0.25);
+}
+
+.leaflet-popup-content {
+  margin: 14px;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.leaflet-container a {
+  color: #68452f;
+}
+
+.leaflet-control-zoom a {
+  background: #fffdf9;
+  color: #30231c;
+  border-color: rgba(104, 69, 47, 0.2);
+}
+
+.luminexus-marker {
+  background: transparent;
+  border: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,37 @@
+record_id,official_asset_id,location_name,street_name,ward,municipality,latitude,longitude,asset_type,wattage,category,status,installation_date,source_dataset,is_demo
+PKD-0001,PKD-SL-0001,Pudukkottai - Main Road near Bus Stand,Main Road,Ward 1,Pudukkottai,10.3819,78.2167,LED,120,led,working,2019-06-14,demo_pudukkottai,true
+PKD-0002,PKD-SL-0002,Pudukkottai - Station Road crossing,Station Road,Ward 1,Pudukkottai,10.3842,78.2198,LED,150,led,working,2021-03-08,demo_pudukkottai,true
+PKD-0003,PKD-SL-0003,Pudukkottai - New Market Street,New Market Street,Ward 2,Pudukkottai,10.3887,78.2211,LED,120,led,faulty,2018-11-22,demo_pudukkottai,true
+PKD-0004,PKD-SL-0004,Pudukkottai - Manjai Road junction,Manjai Road,Ward 2,Pudukkottai,10.3901,78.2244,SODIUM,250,sodium,maintenance,2015-09-30,demo_pudukkottai,true
+PKD-0005,PKD-SL-0005,Pudukkottai - Anna Nagar civic centre,Anna Nagar,Ward 3,Pudukkottai,10.3955,78.2189,LED,120,led,working,2022-01-19,demo_pudukkottai,true
+PKD-0006,PKD-SL-0006,Pudukkottai - Tiruchirappalli Road,Tiruchirappalli Road,Ward 3,Pudukkottai,10.3978,78.2272,LED,180,led,working,2020-07-05,demo_pudukkottai,true
+PKD-0007,PKD-SL-0007,Pudukkottai - Chithirai Square,Chithirai Square,Ward 4,Pudukkottai,10.4012,78.2205,LED,120,led,unverified,2017-04-27,demo_pudukkottai,true
+PKD-0008,PKD-SL-0008,Pudukkottai - Karaikudi Road,Karaikudi Road,Ward 4,Pudukkottai,10.4034,78.2259,LED,150,led,working,2021-12-01,demo_pudukkottai,true
+PKD-0009,PKD-SL-0009,Pudukkottai - East Gandhi Nagar,Gandhi Nagar,Ward 5,Pudukkottai,10.3962,78.2321,LED,120,led,working,2016-08-16,demo_pudukkottai,true
+PKD-0010,PKD-SL-0010,Pudukkottai - West Perumal Nagar,Perumal Nagar,Ward 5,Pudukkottai,10.3988,78.2298,Fluorescent,100,fluorescent,faulty,2013-02-11,demo_pudukkottai,true
+PKD-0011,PKD-SL-0011,Pudukkottai - North Railway colony,Railway colony,Ward 6,Pudukkottai,10.4041,78.2218,LED,120,led,maintenance,2019-10-09,demo_pudukkottai,true
+PKD-0012,PKD-SL-0012,Pudukkottai - South Market Street,Market Street,Ward 6,Pudukkottai,10.4005,78.2175,LED,120,led,working,2020-05-23,demo_pudukkottai,true
+PKD-0013,PKD-SL-0013,Pudukkottai - Old Town temple road,Temple Road,Ward 7,Pudukkottai,10.3871,78.2142,LED,120,led,working,2014-12-04,demo_pudukkottai,true
+PKD-0014,PKD-SL-0014,Pudukkottai - Medical college main road,Medical College Road,Ward 7,Pudukkottai,10.3899,78.2119,LED,180,led,working,2021-08-29,demo_pudukkottai,true
+PKD-0015,PKD-SL-0015,Pudukkottai - Industrial estate gate,Industrial Estate Road,Ward 8,Pudukkottai,10.4123,78.2310,LED,250,led,working,2018-05-21,demo_pudukkottai,true
+PKD-0016,PKD-SL-0016,Pudukkottai - School junction,School Road,Ward 8,Pudukkottai,10.4148,78.2348,LED,120,led,working,2022-02-17,demo_pudukkottai,true
+PKD-0017,PKD-SL-0017,Pudukkottai - Bus stand overhead,Bus Stand Road,Ward 1,Pudukkottai,10.3802,78.2188,LED,150,led,faulty,2017-07-13,demo_pudukkottai,true
+PKD-0018,PKD-SL-0018,Pudukkottai - Hospital approach,Hospital Road,Ward 2,Pudukkottai,10.3866,78.2160,LED,120,led,working,2020-11-11,demo_pudukkottai,true
+PKD-0019,PKD-SL-0019,Pudukkottai - Cinema complex road,Cinema Road,Ward 3,Pudukkottai,10.3933,78.2233,SODIUM,250,sodium,inactive,2012-09-05,demo_pudukkottai,true
+PKD-0020,PKD-SL-0020,Pudukkottai - Colony entrance,Colony Road,Ward 3,Pudukkottai,10.3951,78.2261,LED,120,led,working,2021-04-22,demo_pudukkottai,true
+PKD-0021,PKD-SL-0021,Pudukkottai - Garden back side,Garden Road,Ward 4,Pudukkottai,10.4022,78.2188,LED,120,led,working,2019-03-30,demo_pudukkottai,true
+PKD-0022,PKD-SL-0022,Pudukkottai - Wholesale market,Wholesale Market Road,Ward 4,Pudukkottai,10.4049,78.2221,LED,180,led,working,2018-12-18,demo_pudukkottai,true
+PKD-0023,PKD-SL-0023,Pudukkottai - Residential block A,Block A Road,Ward 5,Pudukkottai,10.3974,78.2340,LED,120,led,working,2022-06-07,demo_pudukkottai,true
+PKD-0024,PKD-SL-0024,Pudukkottai - Residential block B,Block B Road,Ward 5,Pudukkottai,10.3992,78.2312,LED,120,led,working,2020-10-25,demo_pudukkottai,true
+PKD-0025,PKD-SL-0025,Pudukkottai - Tank street,Tank Street,Ward 6,Pudukkottai,10.4018,78.2199,LED,120,led,working,2016-01-20,demo_pudukkottai,true
+PKD-0026,PKD-SL-0026,Pudukkottai - Court road,Court Road,Ward 7,Pudukkottai,10.3881,78.2130,LED,120,led,working,2019-08-08,demo_pudukkottai,true
+PKD-0027,PKD-SL-0027,Pudukkottai - Corporation office road,Corporation Road,Ward 7,Pudukkottai,10.3907,78.2108,LED,150,led,working,2021-02-24,demo_pudukkottai,true
+PKD-0028,PKD-SL-0028,Pudukkottai - Industrial link road,Industrial Link Road,Ward 8,Pudukkottai,10.4161,78.2377,LED,250,led,working,2017-11-30,demo_pudukkottai,true
+PKD-0029,PKD-SL-0029,Pudukkottai - Transport office road,Transport Office Road,Ward 1,Pudukkottai,10.3828,78.2155,LED,120,led,working,2020-09-14,demo_pudukkottai,true
+PKD-0030,PKD-SL-0030,Pudukkottai - Market extension,Market Extension,Ward 2,Pudukkottai,10.3874,78.2230,Fluorescent,100,fluorescent,maintenance,2014-06-19,demo_pudukkottai,true
+PKD-0031,PKD-SL-0031,Pudukkottai - New colony gate,New Colony Road,Ward 3,Pudukkottai,10.3989,78.2290,LED,120,led,working,2023-01-11,demo_pudukkottai,true
+PKD-0032,PKD-SL-0032,Pudukkottai - Lake view road,Lake View Road,Ward 4,Pudukkottai,10.4057,78.2166,LED,120,led,working,2018-03-27,demo_pudukkottai,true
+PKD-0033,PKD-SL-0033,Pudukkottai - Estate check post,Estate Check Post Road,Ward 6,Pudukkottai,10.4063,78.2240,LED,180,led,working,2019-12-12,demo_pudukkottai,true
+PKD-0034,PKD-SL-0034,Pudukkottai - Town hall road,Town Hall Road,Ward 7,Pudukkottai,10.3862,78.2111,LED,120,led,working,2020-04-03,demo_pudukkottai,true
+PKD-0035,PKD-SL-0035,Pudukkottai - Cantonment main,Cantonment Main Road,Ward 8,Pudukkottai,10.4189,78.2401,LED,250,led,working,2016-10-27,demo_pudukkottai,true
+PKD-0036,PKD-SL-0036,Pudukkottai - Railway station approach,Railway Station Road,Ward 1,Pudukkottai,10.3794,78.2142,LED,120,led,working,2021-09-23,demo_pudukkottai,true
